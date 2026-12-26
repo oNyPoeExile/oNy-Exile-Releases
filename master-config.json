@@ -1,1 +1,303 @@
-{"autoFilters":{"gold":{"background":[252,231,243],"border":[255,79,216],"fontSizes":[{"fontSize":45,"minStack":1000},{"fontSize":36,"minStack":100},{"fontSize":28,"minStack":1}],"text":[131,24,67]},"namedHighlights":{"Chaos Orb":{"background":[128,0,200],"border":[190,120,255],"text":[255,255,255]},"Divine Orb":{"background":[255,255,255],"border":[220,0,0],"text":[220,0,0]},"Exalted Orb":{"background":[255,220,0],"border":[255,160,0],"text":[40,30,0]},"Mirror of Kalandra":{"background":[255,255,255],"border":[220,0,0],"text":[220,0,0]}},"tiers":{"A":{"background":[128,0,200],"border":[190,120,255],"text":[255,255,255]},"B":{"background":[255,170,60],"border":[255,140,0],"text":[40,20,0]},"C":{"background":[0,0,0],"border":[255,79,216],"text":[255,79,216]},"S":{"background":[255,255,255],"border":[220,0,0],"text":[220,0,0]}}},"buildSites":{"poe1":[{"text":"Path of Building","url":"https://pathofbuilding.community/"},{"text":"pobb.in","url":"https://pobb.in/"},{"text":"Maxroll","url":"https://maxroll.gg/poe"},{"text":"poe.ninja builds","url":"https://poe.ninja/poe1/builds"},{"text":"PoE Planner","url":"https://poeplanner.com/"},{"text":"PoEDB","url":"https://poedb.tw/"}],"poe2":[{"text":"Path of Building","url":"https://pathofbuilding.community/"},{"text":"pobb.in","url":"https://pobb.in/"},{"text":"Mobalytics","url":"https://mobalytics.gg/poe-2"},{"text":"Maxroll","url":"https://maxroll.gg/poe2"},{"text":"poe.ninja builds","url":"https://poe.ninja/poe2/builds"},{"text":"PoE2DB","url":"https://poe2db.tw/"}]},"defaultLeagues":{"poe1":["Covens","Hardcore Covens","Standard","Hardcore"],"poe2":["Conquerors of Wraeclast","HC Conquerors of Wraeclast","Standard","Hardcore"]},"guideCategories":["all","iniciante","craft","economia","campanha","endgame","builds","filtros"],"masterVersion":1,"minAppVersion":"0.1.0-beta.1","notice":null,"priceCategories":{"poe1":["favorites","exchange:Currency","exchange:Fragment","exchange:Essence","exchange:Fossil","exchange:Scarab","exchange:DeliriumOrb","exchange:Oil","exchange:Omen","exchange:Tattoo","exchange:DivinationCard","stash-item:UniqueArmour","stash-item:UniqueWeapon","stash-item:UniqueAccessory","stash-item:UniqueJewel","stash-item:UniqueFlask","stash-item:UniqueRelic"],"poe2":["favorites","Currency","Essences","Delirium","Breach","Abyss","AtziriTemple","Fragments","Runes","Ritual","SoulCores","Idols","UncutGems","Expedition","Verisium","Gems","Conquerors","stash:UniqueArmours","stash:UniqueWeapons","stash:UniqueAccessories","stash:UniqueJewels","stash:UniqueFlasks","stash:UniqueOthers"]},"updatedAt":"2026-12-25"}
+{
+  "autoFilters": {
+    "gold": {
+      "background": [
+        252,
+        231,
+        243
+      ],
+      "border": [
+        255,
+        79,
+        216
+      ],
+      "fontSizes": [
+        {
+          "fontSize": 45,
+          "minStack": 1000
+        },
+        {
+          "fontSize": 36,
+          "minStack": 100
+        },
+        {
+          "fontSize": 28,
+          "minStack": 1
+        }
+      ],
+      "text": [
+        131,
+        24,
+        67
+      ]
+    },
+    "namedHighlights": {
+      "Chaos Orb": {
+        "background": [
+          128,
+          0,
+          200
+        ],
+        "border": [
+          190,
+          120,
+          255
+        ],
+        "text": [
+          255,
+          255,
+          255
+        ]
+      },
+      "Divine Orb": {
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "border": [
+          220,
+          0,
+          0
+        ],
+        "text": [
+          220,
+          0,
+          0
+        ]
+      },
+      "Exalted Orb": {
+        "background": [
+          255,
+          220,
+          0
+        ],
+        "border": [
+          255,
+          160,
+          0
+        ],
+        "text": [
+          40,
+          30,
+          0
+        ]
+      },
+      "Mirror of Kalandra": {
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "border": [
+          220,
+          0,
+          0
+        ],
+        "text": [
+          220,
+          0,
+          0
+        ]
+      }
+    },
+    "tiers": {
+      "A": {
+        "background": [
+          128,
+          0,
+          200
+        ],
+        "border": [
+          190,
+          120,
+          255
+        ],
+        "text": [
+          255,
+          255,
+          255
+        ]
+      },
+      "B": {
+        "background": [
+          255,
+          170,
+          60
+        ],
+        "border": [
+          255,
+          140,
+          0
+        ],
+        "text": [
+          40,
+          20,
+          0
+        ]
+      },
+      "C": {
+        "background": [
+          0,
+          0,
+          0
+        ],
+        "border": [
+          255,
+          79,
+          216
+        ],
+        "text": [
+          255,
+          79,
+          216
+        ]
+      },
+      "S": {
+        "background": [
+          255,
+          255,
+          255
+        ],
+        "border": [
+          220,
+          0,
+          0
+        ],
+        "text": [
+          220,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "buildSites": {
+    "poe1": [
+      {
+        "text": "Path of Building",
+        "url": "https://pathofbuilding.community/"
+      },
+      {
+        "text": "pobb.in",
+        "url": "https://pobb.in/"
+      },
+      {
+        "text": "Maxroll",
+        "url": "https://maxroll.gg/poe"
+      },
+      {
+        "text": "poe.ninja builds",
+        "url": "https://poe.ninja/poe1/builds"
+      },
+      {
+        "text": "PoE Planner",
+        "url": "https://poeplanner.com/"
+      },
+      {
+        "text": "PoEDB",
+        "url": "https://poedb.tw/"
+      }
+    ],
+    "poe2": [
+      {
+        "text": "Path of Building",
+        "url": "https://pathofbuilding.community/"
+      },
+      {
+        "text": "pobb.in",
+        "url": "https://pobb.in/"
+      },
+      {
+        "text": "Mobalytics",
+        "url": "https://mobalytics.gg/poe-2"
+      },
+      {
+        "text": "Maxroll",
+        "url": "https://maxroll.gg/poe2"
+      },
+      {
+        "text": "poe.ninja builds",
+        "url": "https://poe.ninja/poe2/builds"
+      },
+      {
+        "text": "PoE2DB",
+        "url": "https://poe2db.tw/"
+      }
+    ]
+  },
+  "defaultLeagues": {
+    "poe1": [
+      "Covens",
+      "Hardcore Covens",
+      "Standard",
+      "Hardcore"
+    ],
+    "poe2": [
+      "Conquerors of Wraeclast",
+      "HC Conquerors of Wraeclast",
+      "Standard",
+      "Hardcore"
+    ]
+  },
+  "guideCategories": [
+    "all",
+    "iniciante",
+    "craft",
+    "economia",
+    "campanha",
+    "endgame",
+    "builds",
+    "filtros"
+  ],
+  "masterVersion": 1,
+  "minAppVersion": "1.0.0",
+  "notice": null,
+  "priceCategories": {
+    "poe1": [
+      "favorites",
+      "exchange:Currency",
+      "exchange:Fragment",
+      "exchange:Essence",
+      "exchange:Fossil",
+      "exchange:Scarab",
+      "exchange:DeliriumOrb",
+      "exchange:Oil",
+      "exchange:Omen",
+      "exchange:Tattoo",
+      "exchange:DivinationCard",
+      "stash-item:UniqueArmour",
+      "stash-item:UniqueWeapon",
+      "stash-item:UniqueAccessory",
+      "stash-item:UniqueJewel",
+      "stash-item:UniqueFlask",
+      "stash-item:UniqueRelic"
+    ],
+    "poe2": [
+      "favorites",
+      "Currency",
+      "Essences",
+      "Delirium",
+      "Breach",
+      "Abyss",
+      "AtziriTemple",
+      "Fragments",
+      "Runes",
+      "Ritual",
+      "SoulCores",
+      "Idols",
+      "UncutGems",
+      "Expedition",
+      "Verisium",
+      "Gems",
+      "Conquerors",
+      "stash:UniqueArmours",
+      "stash:UniqueWeapons",
+      "stash:UniqueAccessories",
+      "stash:UniqueJewels",
+      "stash:UniqueFlasks",
+      "stash:UniqueOthers"
+    ]
+  },
+  "updatedAt": "2026-12-25"
+}
